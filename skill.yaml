@@ -1,0 +1,2 @@
+name: video_replicate_lab
+description: 复刻参考视频、反推提示词、做同款长视频时使用：量硬数据找切点，按画面分流写母版提示词，本机 ComfyUI 首尾帧分段生成，拼接放大交付（Austin 专属，2026-12-14 固化）
